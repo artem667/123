@@ -1,0 +1,21 @@
+-- database: ./movie.db
+
+SELECT title,budget FROM movies;
+SELECT budget FROM movies;
+SELECT * FROM movies WHERE 290000000<budget< 300000000;
+
+SELECT * FROM movies
+ORDER BY RANDOM()
+LIMIT 1;
+
+SELECT * FROM movies WHERE vote_average == 9.3;
+
+
+SELECT  title, release_date
+FROM movies
+WHERE release_date > '2008' AND release_date < '2010';
+
+
+SELECT vote_average, title
+FROM movies
+ORDER BY vote_average DESC
